@@ -1,0 +1,5 @@
+model,auroc
+logistic,0.8136
+"boosting, depth 3, rate 0.1",0.8464
+"boosting, depth 5, rate 0.05",0.8471
+"boosting, depth 5, rate 0.1",0.8458

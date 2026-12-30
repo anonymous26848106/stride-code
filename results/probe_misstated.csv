@@ -1,0 +1,17 @@
+T,damage,stated,share,interval_score
+40,missing,none stated,0.0000,19.3776
+40,missing,half,0.9200,4.6449
+40,missing,correct,0.9300,4.7358
+40,missing,double,0.9700,5.1724
+40,reversed,none stated,0.7200,4.4245
+40,reversed,half,0.9800,4.5810
+40,reversed,correct,0.9600,4.5746
+40,reversed,double,0.9800,4.6026
+150,missing,none stated,0.0000,21.2121
+150,missing,half,0.9200,2.0223
+150,missing,correct,0.9300,2.0223
+150,missing,double,0.9300,2.0169
+150,reversed,none stated,0.1900,3.9650
+150,reversed,half,0.8700,2.2497
+150,reversed,correct,0.9400,2.1598
+150,reversed,double,0.8500,2.3726

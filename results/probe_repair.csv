@@ -1,0 +1,14 @@
+T,damage,method,factor,infinite_scores,interval_score,minus_stride,diff_lower,diff_upper
+40,none,stride,1.5281,0.0000,3.6732,,,
+40,none,plugin,1.5636,0.0000,3.7255,0.0523,0.0087,0.1002
+40,missing,stride,1.5380,0.0000,4.5413,,,
+40,missing,plugin,inf,1.0000,nan,,,
+40,missing,no re-selection,2.0687,0.0000,5.0759,0.5346,0.4515,0.6213
+40,reversed,stride,1.6651,0.0000,4.0616,,,
+40,reversed,plugin,2.2503,0.0000,4.9711,0.9095,0.7979,1.0322
+150,none,stride,1.2652,0.0000,1.5762,,,
+150,none,plugin,1.2610,0.0000,1.5639,-0.0123,-0.0317,0.0069
+150,missing,stride,1.2625,0.0000,2.0005,,,
+150,missing,plugin,inf,1.0000,nan,,,
+150,reversed,stride,1.4096,0.0000,2.0844,,,
+150,reversed,plugin,3.2428,0.0000,3.9361,1.8517,1.7164,2.0150

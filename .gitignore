@@ -1,0 +1,5 @@
+/output*/
+/data/case_study/panel.csv
+__pycache__/
+*.pyc
+.DS_Store

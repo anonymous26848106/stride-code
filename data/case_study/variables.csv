@@ -1,0 +1,15 @@
+name,description,source
+npl,non-performing loan ratio,simulated
+car,capital adequacy ratio,simulated
+nim,net interest margin,simulated
+roe,return on equity,simulated
+ldr,loan-to-deposit ratio,simulated
+provision,provision coverage,simulated
+zscore,Z-score,simulated
+gdp,GDP growth,observed
+cpi,average CPI inflation,observed
+policy_rate,policy rate,observed
+price,price level of a basket of 24 listed stocks,observed
+return,quarterly return of the basket,observed
+volume,average daily traded volume,observed
+value,average daily traded value,observed

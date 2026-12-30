@@ -1,0 +1,374 @@
+{
+ "main_p1": {
+  "stride": {
+   "19": {
+    "none": 1.944,
+    "extra": 2.022,
+    "missing": 1.3285,
+    "reversed": 2.2215
+   },
+   "30": {
+    "none": 1.7365,
+    "extra": 1.757,
+    "missing": 1.5595,
+    "reversed": 1.9475
+   },
+   "40": {
+    "none": 1.799,
+    "extra": 1.861,
+    "missing": 1.6485,
+    "reversed": 1.9785
+   },
+   "80": {
+    "none": 1.4915,
+    "extra": 1.52,
+    "missing": 1.418,
+    "reversed": 1.687
+   },
+   "150": {
+    "none": 1.295,
+    "extra": 1.367,
+    "missing": 1.292,
+    "reversed": 1.5015
+   }
+  }
+ },
+ "main_p2": {
+  "stride": {
+   "30": {
+    "none": null,
+    "extra": null,
+    "missing": null,
+    "reversed": null
+   },
+   "40": {
+    "none": 1.8265,
+    "extra": 1.832,
+    "missing": 1.559,
+    "reversed": 2.0665
+   },
+   "80": {
+    "none": 1.395,
+    "extra": 1.3985,
+    "missing": 1.342,
+    "reversed": 1.5465
+   },
+   "150": {
+    "none": 1.231,
+    "extra": 1.2715,
+    "missing": 1.257,
+    "reversed": 1.428
+   }
+  }
+ },
+ "main_p3": {
+  "stride": {
+   "40": {
+    "none": null,
+    "extra": null,
+    "missing": null,
+    "reversed": null
+   },
+   "80": {
+    "none": 1.435,
+    "extra": 1.47,
+    "missing": 1.359,
+    "reversed": 1.59
+   },
+   "150": {
+    "none": 1.212,
+    "extra": 1.272,
+    "missing": 1.2305,
+    "reversed": 1.424
+   }
+  }
+ },
+ "compare": {
+  "stride": {
+   "40": {
+    "none": 1.7805,
+    "extra": 1.7885,
+    "missing": 1.611,
+    "reversed": 1.9525
+   },
+   "150": {
+    "none": 1.2685,
+    "extra": 1.365,
+    "missing": 1.259,
+    "reversed": 1.5935
+   }
+  },
+  "psel_union": {
+   "40": {
+    "none": 1.03,
+    "extra": 1.113,
+    "missing": 1.057,
+    "reversed": 1.168
+   },
+   "150": {
+    "none": 0.866,
+    "extra": 0.907,
+    "missing": 0.868,
+    "reversed": 1.406
+   }
+  },
+  "psel": {
+   "40": {
+    "none": 1.229,
+    "extra": 1.335,
+    "missing": 1.585,
+    "reversed": 1.47
+   },
+   "150": {
+    "none": 0.962,
+    "extra": 0.997,
+    "missing": 1.648,
+    "reversed": 1.639
+   }
+  },
+  "full_var": {
+   "40": {
+    "none": 1.292,
+    "extra": 1.336,
+    "missing": 1.474,
+    "reversed": 1.502
+   },
+   "150": {
+    "none": 1.258,
+    "extra": 1.25,
+    "missing": 1.896,
+    "reversed": 1.886
+   }
+  },
+  "tlp": {
+   "40": {
+    "none": 1.106,
+    "extra": 1.149,
+    "missing": 1.46,
+    "reversed": 1.232
+   },
+   "150": {
+    "none": 1.063,
+    "extra": 1.095,
+    "missing": 1.362,
+    "reversed": 1.647
+   }
+  },
+  "bvar": {
+   "40": {
+    "none": 1.539,
+    "extra": 1.602,
+    "missing": 2.829,
+    "reversed": 2.148
+   },
+   "150": {
+    "none": 1.168,
+    "extra": 1.194,
+    "missing": 2.918,
+    "reversed": 2.391
+   }
+  },
+  "no_counts": {
+   "40": {
+    "none": 1.664,
+    "extra": 1.712,
+    "missing": 3.501,
+    "reversed": 1.953
+   },
+   "150": {
+    "none": 1.174,
+    "extra": 1.229,
+    "missing": 1.218,
+    "reversed": 1.347
+   }
+  }
+ },
+ "feedback": {
+  "stride": {
+   "19": {
+    "none": 1.3965,
+    "extra": 1.4045,
+    "missing": 0.967,
+    "reversed": 1.5855
+   },
+   "30": {
+    "none": 1.4085,
+    "extra": 1.386,
+    "missing": 1.16,
+    "reversed": 1.569
+   },
+   "40": {
+    "none": 1.348,
+    "extra": 1.3295,
+    "missing": 1.1725,
+    "reversed": 1.555
+   },
+   "80": {
+    "none": 1.1995,
+    "extra": 1.23,
+    "missing": 1.046,
+    "reversed": 1.5115
+   },
+   "150": {
+    "none": 1.14,
+    "extra": 1.1525,
+    "missing": 1.076,
+    "reversed": 1.525
+   }
+  }
+ },
+ "error10": {
+  "stride": {
+   "19": {
+    "none": 1.9825,
+    "extra": 2.1005,
+    "missing": 1.4325,
+    "reversed": 2.827
+   },
+   "30": {
+    "none": 2.0605,
+    "extra": 1.945,
+    "missing": 1.7865,
+    "reversed": 2.412
+   },
+   "40": {
+    "none": 1.8925,
+    "extra": 1.921,
+    "missing": 1.8055,
+    "reversed": 2.224
+   },
+   "80": {
+    "none": 1.763,
+    "extra": 1.757,
+    "missing": 1.7095,
+    "reversed": 2.052
+   },
+   "150": {
+    "none": 1.685,
+    "extra": 1.713,
+    "missing": 1.6195,
+    "reversed": 1.967
+   }
+  }
+ },
+ "error30": {
+  "stride": {
+   "19": {
+    "none": 2.147,
+    "extra": 2.263,
+    "missing": 1.5705,
+    "reversed": 3.014
+   },
+   "30": {
+    "none": 2.331,
+    "extra": 2.226,
+    "missing": 2.1,
+    "reversed": 2.713
+   },
+   "40": {
+    "none": 2.303,
+    "extra": 2.2355,
+    "missing": 2.1315,
+    "reversed": 2.7545
+   },
+   "80": {
+    "none": 2.3205,
+    "extra": 2.3185,
+    "missing": 2.208,
+    "reversed": 2.7405
+   },
+   "150": {
+    "none": 2.478,
+    "extra": 2.439,
+    "missing": 2.2985,
+    "reversed": 2.876
+   }
+  }
+ },
+ "compare_feedback": {
+  "stride": {
+   "40": {
+    "none": 1.4355,
+    "extra": 1.3955,
+    "missing": 1.191,
+    "reversed": 1.611
+   },
+   "150": {
+    "none": 1.1375,
+    "extra": 1.129,
+    "missing": 1.0415,
+    "reversed": 1.502
+   }
+  },
+  "psel_union": {
+   "40": {
+    "none": 0.772,
+    "extra": 0.826,
+    "missing": 0.825,
+    "reversed": 0.868
+   },
+   "150": {
+    "none": 0.693,
+    "extra": 0.739,
+    "missing": 0.71,
+    "reversed": 1.12
+   }
+  },
+  "psel": {
+   "40": {
+    "none": 1.036,
+    "extra": 1.021,
+    "missing": 1.138,
+    "reversed": 1.084
+   },
+   "150": {
+    "none": 0.794,
+    "extra": 0.817,
+    "missing": 1.075,
+    "reversed": 1.238
+   }
+  },
+  "full_var": {
+   "40": {
+    "none": 1.146,
+    "extra": 1.147,
+    "missing": 1.22,
+    "reversed": 1.223
+   },
+   "150": {
+    "none": 1.045,
+    "extra": 1.061,
+    "missing": 1.284,
+    "reversed": 1.583
+   }
+  },
+  "tlp": {
+   "40": {
+    "none": 0.925,
+    "extra": 0.936,
+    "missing": 1.123,
+    "reversed": 0.992
+   },
+   "150": {
+    "none": 0.854,
+    "extra": 0.905,
+    "missing": 1.295,
+    "reversed": 1.428
+   }
+  },
+  "bvar": {
+   "40": {
+    "none": 1.198,
+    "extra": 1.337,
+    "missing": 2.107,
+    "reversed": 1.631
+   },
+   "150": {
+    "none": 0.991,
+    "extra": 1.031,
+    "missing": 1.956,
+    "reversed": 2.037
+   }
+  }
+ }
+}

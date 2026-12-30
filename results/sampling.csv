@@ -1,0 +1,4 @@
+p,cells,below,below_expected,prob_at_least,mean_share,mean_share_unrounded,mean_share_se,prob_mean_as_low,mean_share_pair_left_out,min_ks_p
+1,20,3,1.3935,0.1955,0.8972,0.8972,0.0046,0.2920,0.8969,0.1767
+2,12,3,0.8915,0.1025,0.8899,0.8899,0.0060,0.0885,0.8899,0.1659
+3,8,0,0.6065,1.0000,0.8879,0.8876,0.0072,0.0860,0.8874,0.1259
