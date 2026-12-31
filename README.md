@@ -44,7 +44,7 @@ generator, compute one score per topology with `stride.calibration.run_score`, a
 ./reproduce.sh
 ```
 
-The case study is skipped unless its panel is present (see the notes). The simulations take about 7 hours with ten processes on a laptop (Apple M4 Pro). `python scripts/simulate.py --list`
+The case study is skipped unless its panel is present (see the notes). The simulations take about 9 hours with ten processes on a laptop (Apple M4 Pro). `python scripts/simulate.py --list`
 shows them, and each can be run by name. For a quick check of the pipeline, add `--limit 20 --output output-check` to
 `simulate.py` and pass the same folder, with a separate `--results` folder, to `calibrate.py`.
 
@@ -56,7 +56,8 @@ covered shares and factors follow from these scores, and `scripts/sampling.py` n
 | Covered share, factor, width and score on the main test; figure of the covered shares | `tables.py`, `figures.py` | `main_test.csv` |
 | Sampling variability, topology profiles, seed pairs | `sampling.py` | `sampling*.csv`, `profiles.csv`, `seed_pairs.csv` |
 | Comparison at the same guarantee level, value of the stated damage | `tables.py` | `compare.csv` |
-| Role of repair, misstated counts, negligible effects | `probe.py` | `probe_*.csv` |
+| Replication, role of repair and re-selection, joint bands | `replication.py`, `sampling.py` | `replication*.csv`, `reselection.csv`, `bands.csv` |
+| Misstated counts, negligible effects | `probe.py` | `probe_misstated.csv`, `probe_zero.csv` |
 | Departures from the generator | `tables.py` | `departures.csv` |
 | Recalibration on other simulators, comparison with feedback | `tables.py` | `recalibration*.csv`, `compare_feedback.csv` |
 | Reliability flag | `flag.py` | `flag.csv`, `flag_selection.csv` |
@@ -66,14 +67,14 @@ covered shares and factors follow from these scores, and `scripts/sampling.py` n
 
 | Path | Content |
 |---|---|
-| `stride/method.py` | the interval, the variant without stated counts, and the residual-bootstrap plug-in |
+| `stride/method.py` | the interval, the variant without stated counts, the residual-bootstrap plug-in and joint bands |
 | `stride/estimator.py`, `effects.py`, `skeleton.py` | least squares and bootstrap, impulse responses, skeletons and their damage |
 | `stride/calibration.py`, `evaluation.py` | scores, factors, covered shares, interval scores |
 | `stride/baselines.py` | the five reference methods |
 | `stride/topology.py`, `generator.py` | random graphs and systems |
 | `stride/simulation.py`, `experiments.py` | one simulated unit, and the list of all runs with their seeds |
 | `stride/flag.py`, `panel.py` | features of the flag, reading of the case-study data |
-| `data/topologies/` | the three topology sets; `python -m stride.topology` generates them again |
+| `data/topologies/` | the four topology sets; `python -m stride.topology` generates them again |
 | `data/case_study/` | variables and assumed skeleton of the case study, without the panel |
 
 ## Notes
@@ -85,8 +86,11 @@ covered shares and factors follow from these scores, and `scripts/sampling.py` n
   observed or simulated.
 - **Random numbers.** Every stream is derived from the seed of the topology, so results do not depend on the number of
   processes. Calibration and test topologies with the same index share their seeds in the main experiment.
+  The replication uses separate seeds.
 - **Reliability flag.** A pair counts as missed when its true effect lies outside the final interval. The features that
   involve the estimate use the point estimate, which can differ from the midpoint of the interval.
+- **Role of repair.** `probe_repair.csv` is an earlier, smaller version of the comparison in `bands.csv` and
+  `reselection.csv` on the design topologies. It is not used in the paper.
 - **Test parts.** In the study every test part was run once, after the factors had been computed. The flag was
   trained and evaluated a second time, after a correction of its label and of the direction of its graph features. The runs named
   `departure_*` and the analyses in `sampling.py`, `probe.py` and `case_study.py` are exploratory.

@@ -21,6 +21,7 @@ PROFILES = ("erdos_renyi", "scale_free_hub")
 SETS = {
     "main": (20261116, {"design": 100, "calibration": 550, "test": 550}),
     "recalibration": (20261227, {"design": 20, "calibration": 550, "test": 550}),
+    "replication": (20261231, {"design": 20, "calibration": 550, "test": 550}),
     "flag": (20261115, {"design": 60, "calibration": 150, "test": 150}),
 }
 

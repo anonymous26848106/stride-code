@@ -10,7 +10,7 @@ import numpy as np
 from stride.calibration import calibrated_factor, clopper_pearson, order_statistic, run_score
 from stride.effects import cumulative, irf
 from stride.generator import draw_system
-from stride.method import plugin, rescale, stride
+from stride.method import joint_band, plugin, rescale, stride
 from stride.flag import FEATURES, pair_features
 from stride.panel import DATA, load_panel
 from stride.simulation import Setting, run_unit
@@ -70,6 +70,18 @@ class Method(unittest.TestCase):
         np.testing.assert_allclose(wide.lo + wide.hi, res.lo + res.hi)
         np.testing.assert_allclose(wide.hi - wide.lo, 2 * (res.hi - res.lo))
         self.assertEqual(rescale(res, None).status, "abstain")
+
+
+    def test_joint_bands(self):
+        res = stride(self.data, self.system.true_skeleton(), 1, 4, 199, np.random.default_rng(3))
+        off, sizes = ~np.eye(14, dtype=bool), []
+        for share in (0.0, 0.1):
+            band = joint_band(res, share)
+            moved = res.draws - res.draws.mean(axis=0) + res.C              # draws centred at the estimate
+            outside = ((moved < band.lo) | (moved > band.hi))[:, off & (res.draws.std(axis=0) > 0)]
+            self.assertAlmostEqual(float((outside.mean(axis=1) <= share).mean()), 0.9, delta=0.02)
+            sizes.append((band.hi - band.lo)[off].mean())
+        self.assertGreater(sizes[0], sizes[1])
 
 
 class Flag(unittest.TestCase):

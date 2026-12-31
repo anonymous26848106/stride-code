@@ -1,31 +1,31 @@
 cause,effect,stated,data,estimate,lower,upper,excludes_zero_in_a_seed
-policy_rate,return,none,observed,-0.3622,-1.5348,0.8398,False
-policy_rate,return,4 missing,observed,-0.0456,-1.7931,1.8945,False
-policy_rate,return,11 missing,observed,0.2076,-3.2348,3.9469,False
-policy_rate,value,none,observed,-0.5180,-1.9299,0.8558,False
-policy_rate,value,4 missing,observed,-0.6483,-4.8356,3.0388,False
-policy_rate,value,11 missing,observed,-0.7489,-8.0820,6.8028,False
-policy_rate,gdp,none,observed,0.3199,-0.7199,1.3680,False
-policy_rate,gdp,4 missing,observed,0.5389,-1.8286,2.9258,False
-policy_rate,gdp,11 missing,observed,0.1622,-4.7037,6.6032,False
-policy_rate,cpi,none,observed,-0.0600,-1.8183,1.8065,False
-policy_rate,cpi,4 missing,observed,0.1423,-4.0698,3.7078,False
-policy_rate,cpi,11 missing,observed,0.2912,-7.9781,7.2481,False
-cpi,volume,none,observed,-0.3530,-2.5867,2.1910,False
-cpi,volume,4 missing,observed,-0.1601,-3.0042,2.5148,False
-cpi,volume,11 missing,observed,-0.2003,-4.0924,3.2462,False
-policy_rate,npl,none,illustrative,1.1001,-1.3331,3.5252,False
-policy_rate,npl,4 missing,illustrative,0.2148,-5.5491,5.1945,False
-policy_rate,npl,11 missing,illustrative,0.2523,-9.6361,8.7025,False
-policy_rate,roe,none,illustrative,-0.1350,-0.8782,0.6080,False
-policy_rate,roe,4 missing,illustrative,-0.1046,-2.8446,2.2358,False
-policy_rate,roe,11 missing,illustrative,0.1261,-5.5055,6.2365,False
-cpi,roe,none,illustrative,0.1429,-0.5833,0.8504,False
-cpi,roe,4 missing,illustrative,0.2324,-1.3473,1.9069,False
-cpi,roe,11 missing,illustrative,0.3961,-2.1359,3.4364,False
-gdp,car,none,illustrative,-0.0555,-0.9786,1.1665,False
-gdp,car,4 missing,illustrative,0.2418,-0.7951,1.5563,False
-gdp,car,11 missing,illustrative,0.1824,-2.8434,2.7855,False
-ldr,npl,none,illustrative,-0.3478,-2.4123,1.7115,False
-ldr,npl,4 missing,illustrative,-0.4175,-4.8920,3.3985,False
-ldr,npl,11 missing,illustrative,-0.2892,-5.2441,3.6784,False
+policy_rate,return,none,observed,0.0643,-2.0485,1.7136,False
+policy_rate,return,4 missing,observed,-0.0714,-1.8170,1.7921,False
+policy_rate,return,11 missing,observed,-0.3812,-4.2988,3.0074,False
+policy_rate,value,none,observed,-0.6351,-3.5142,1.9857,False
+policy_rate,value,4 missing,observed,-0.8300,-4.5279,2.9024,False
+policy_rate,value,11 missing,observed,-0.7632,-6.8608,6.6484,False
+policy_rate,gdp,none,observed,0.0176,-1.9357,1.9062,False
+policy_rate,gdp,4 missing,observed,-0.5785,-2.8354,1.6898,False
+policy_rate,gdp,11 missing,observed,0.1931,-5.0731,5.1098,False
+policy_rate,cpi,none,observed,1.4234,-2.0365,5.3872,False
+policy_rate,cpi,4 missing,observed,1.1387,-1.6705,5.3488,False
+policy_rate,cpi,11 missing,observed,2.3641,-4.7301,13.6479,False
+cpi,volume,none,observed,-0.4861,-3.3319,2.8202,False
+cpi,volume,4 missing,observed,-0.4647,-4.3980,3.7665,False
+cpi,volume,11 missing,observed,-0.6754,-9.3364,6.6567,False
+policy_rate,npl,none,illustrative,2.2412,-1.3405,5.5383,False
+policy_rate,npl,4 missing,illustrative,1.7350,-0.9790,5.1511,False
+policy_rate,npl,11 missing,illustrative,2.4073,-4.0079,9.0970,False
+policy_rate,roe,none,illustrative,-0.3523,-1.7215,1.0765,False
+policy_rate,roe,4 missing,illustrative,-0.5559,-2.4835,1.1935,False
+policy_rate,roe,11 missing,illustrative,-0.1854,-5.4776,5.1397,False
+cpi,roe,none,illustrative,0.0616,-0.8753,1.1014,False
+cpi,roe,4 missing,illustrative,0.0796,-1.6747,1.7302,False
+cpi,roe,11 missing,illustrative,0.1594,-4.6878,6.0762,False
+gdp,car,none,illustrative,-0.1397,-1.8722,1.5374,False
+gdp,car,4 missing,illustrative,0.0280,-1.4513,1.2553,False
+gdp,car,11 missing,illustrative,-0.1812,-2.7963,1.8659,False
+ldr,npl,none,illustrative,0.5747,-3.9625,4.6254,False
+ldr,npl,4 missing,illustrative,0.3856,-2.5570,3.2208,False
+ldr,npl,11 missing,illustrative,0.0433,-5.1786,4.4562,False

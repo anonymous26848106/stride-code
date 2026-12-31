@@ -22,7 +22,7 @@ def read_scores(path):
     out = {}
     with gzip.open(path, "rt", newline="") as f:
         for r in csv.DictReader(f):
-            if r["run"].startswith("main_p") and r["method"] == "stride":
+            if r["run"].startswith(("main_p", "replication_p1")) and r["method"] == "stride":
                 key = r["run"], int(r["T"]), r["damage"]
                 out.setdefault(key, np.full(550, np.nan))[int(r["topology"])] = float(r["score"])
     return out
@@ -35,6 +35,29 @@ def finite(x):
 def low(scores, c):
     """Whether the exact interval of the covered share stays below 0.90."""
     return clopper_pearson(int((scores <= c).sum()), len(scores))[1] < 0.90
+
+
+def replication(scores, main_calibration):
+    """Is the covered share of the replication lower at one sample size than new splits of the topologies explain?
+
+    The calibration part of the main set and the test part of the replication set are pooled and split again within each
+    profile. Statistics: the mean covered share per sample size, and its minimum over the sample sizes."""
+    rng = np.random.default_rng(1)
+    profile = np.array([t.profile for t in main_calibration + load("replication", "test")])
+    n, sizes = len(main_calibration), SIZES[1]
+    S = {(T, k): np.concatenate((scores["main_p1_calibration", T, k], scores["replication_p1_test", T, k])) for T in sizes for k in KINDS}
+
+    def shares(cal, test):
+        return np.array([np.mean([(finite(S[T, k][test]) <= order_statistic(finite(S[T, k][cal]))).mean() for k in KINDS]) for T in sizes])
+
+    observed = shares(np.arange(n), np.arange(n, len(profile)))
+    null = []
+    for _ in range(N_DRAWS):
+        parts = [(q[: n // 2], q[n // 2:]) for q in (rng.permutation(np.flatnonzero(profile == name)) for name in PROFILES)]
+        null.append(shares(*(np.concatenate(x) for x in zip(*parts))))
+    null = np.array(null)
+    rows = [{"T": T, "mean_share": float(o), "prob_as_low": float(np.mean(null[:, i] <= o + 1e-12))} for i, (T, o) in enumerate(zip(sizes, observed))]
+    return rows + [{"T": "lowest", "mean_share": float(observed.min()), "prob_as_low": float(np.mean(null.min(axis=1) <= observed.min() + 1e-12))}]
 
 
 def main():
@@ -107,6 +130,7 @@ def main():
                                             "share_own_factor": average(f"share_{q}_own_factor")} for q in PROFILES])
     write_csv(a.results / "seed_pairs.csv", [{"cells": len(correlations), "mean_spearman": float(np.mean(correlations)),
                                               "min": min(correlations), "max": max(correlations)}])
+    write_csv(a.results / "replication_sampling.csv", replication(scores, calibration))
 
 
 if __name__ == "__main__":

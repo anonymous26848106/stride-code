@@ -1,169 +1,169 @@
 method,stated,cause,effect,estimate,lower,upper,excludes_zero
-plugin,none,gdp,cpi,0.0091,-0.1733,0.2490,False
-plugin,none,gdp,policy_rate,0.1232,-0.0846,0.3471,False
-plugin,none,gdp,price,-0.1688,-0.4137,0.0551,False
-plugin,none,gdp,return,-0.0961,-0.2449,0.0578,False
-plugin,none,gdp,volume,-0.0609,-0.2579,0.0890,False
-plugin,none,gdp,value,-0.1041,-0.3151,0.0632,False
-plugin,none,cpi,gdp,0.0070,-0.5612,0.6796,False
-plugin,none,cpi,policy_rate,0.0693,-0.9705,1.0851,False
-plugin,none,cpi,price,0.0258,-0.6961,0.8414,False
-plugin,none,cpi,return,-0.0359,-0.7359,0.6270,False
-plugin,none,cpi,volume,-0.3530,-1.3505,0.9042,False
-plugin,none,cpi,value,-0.3470,-1.5095,1.2728,False
-plugin,none,policy_rate,gdp,0.3199,-0.2036,0.8653,False
-plugin,none,policy_rate,cpi,-0.0600,-1.0779,0.9346,False
-plugin,none,policy_rate,price,-0.9345,-1.5740,-0.2424,True
-plugin,none,policy_rate,return,-0.3622,-0.8579,0.2707,False
-plugin,none,policy_rate,volume,-0.2514,-0.9171,0.3415,False
-plugin,none,policy_rate,value,-0.5180,-1.2941,0.2480,False
-plugin,none,price,gdp,2.1017,0.4349,4.2213,True
-plugin,none,price,cpi,0.0236,-3.2962,2.5612,False
-plugin,none,price,policy_rate,4.0789,1.8991,6.1254,True
-plugin,none,price,return,-2.7113,-4.3197,-1.1698,True
-plugin,none,price,volume,-0.7788,-3.4579,1.3332,False
-plugin,none,price,value,-1.5145,-4.4275,0.9859,False
-plugin,none,return,gdp,0.0600,-0.0814,0.2351,False
-plugin,none,return,cpi,0.0072,-0.1731,0.2055,False
-plugin,none,return,policy_rate,0.0959,-0.1213,0.3276,False
-plugin,none,return,price,-0.1355,-0.4187,0.0855,False
-plugin,none,return,volume,-0.0490,-0.2544,0.0588,False
-plugin,none,return,value,-0.0836,-0.3050,0.0654,False
-plugin,none,volume,gdp,-0.2846,-1.1979,0.9847,False
-plugin,none,volume,cpi,-2.6343,-5.6955,0.1989,False
-plugin,none,volume,policy_rate,-0.5365,-2.0674,1.6320,False
-plugin,none,volume,price,0.4624,-1.0409,1.4641,False
-plugin,none,volume,return,0.3720,-1.0832,1.3756,False
-plugin,none,volume,value,0.8282,-1.4480,2.8786,False
-plugin,none,value,gdp,-0.7256,-2.8167,0.7544,False
-plugin,none,value,cpi,3.5942,-1.1021,8.7220,False
-plugin,none,value,policy_rate,-1.3306,-4.4473,1.1828,False
-plugin,none,value,price,1.0113,-0.3028,3.5861,False
-plugin,none,value,return,0.9233,-0.7289,3.1535,False
-plugin,none,value,volume,-0.5867,-3.4708,2.5204,False
-stride,none,gdp,cpi,0.0091,-0.3774,0.4614,False
-stride,none,gdp,policy_rate,0.1232,-0.2957,0.5659,False
-stride,none,gdp,price,-0.1688,-0.6350,0.2764,False
-stride,none,gdp,return,-0.0961,-0.3884,0.2118,False
-stride,none,gdp,volume,-0.0609,-0.4095,0.2431,False
-stride,none,gdp,value,-0.1041,-0.4919,0.2374,False
-stride,none,cpi,gdp,0.0070,-1.1452,1.2611,False
-stride,none,cpi,policy_rate,0.0693,-1.9491,2.0554,False
-stride,none,cpi,price,0.0258,-1.3898,1.5468,False
-stride,none,cpi,return,-0.0359,-1.4055,1.2539,False
-stride,none,cpi,volume,-0.3530,-2.4147,1.9684,False
-stride,none,cpi,value,-0.3470,-2.8466,2.6904,False
-stride,none,policy_rate,gdp,0.3199,-0.7586,1.3691,False
-stride,none,policy_rate,cpi,-0.0600,-2.0427,1.8553,False
-stride,none,policy_rate,price,-0.9345,-2.1912,0.3843,False
-stride,none,policy_rate,return,-0.3622,-1.3994,0.7976,False
-stride,none,policy_rate,volume,-0.2514,-1.5179,0.9406,False
-stride,none,policy_rate,value,-0.5180,-2.0184,1.0005,False
-stride,none,price,gdp,2.1017,-1.3395,5.9686,False
-stride,none,price,cpi,0.0236,-6.0608,5.3258,False
-stride,none,price,policy_rate,4.0789,-0.1133,8.1494,False
-stride,none,price,return,-2.7113,-5.7472,0.2841,False
-stride,none,price,volume,-0.7788,-5.7193,3.6068,False
-stride,none,price,value,-1.5145,-6.9462,3.4276,False
-stride,none,return,gdp,0.0600,-0.2308,0.3844,False
-stride,none,return,cpi,0.0072,-0.3518,0.3842,False
-stride,none,return,policy_rate,0.0959,-0.3537,0.5328,False
-stride,none,return,price,-0.1355,-0.6602,0.3144,False
-stride,none,return,volume,-0.0490,-0.4022,0.2066,False
-stride,none,return,value,-0.0836,-0.4766,0.2302,False
-stride,none,volume,gdp,-0.2846,-2.1907,2.0436,False
-stride,none,volume,cpi,-2.6343,-8.7060,3.5018,False
-stride,none,volume,policy_rate,-0.5365,-3.7444,3.4841,False
-stride,none,volume,price,0.4624,-2.2723,2.6010,False
-stride,none,volume,return,0.3720,-2.2437,2.5362,False
-stride,none,volume,value,0.8282,-3.3830,4.8240,False
-stride,none,value,gdp,-0.7256,-4.6922,2.6655,False
-stride,none,value,cpi,3.5942,-7.1927,13.9217,False
-stride,none,value,policy_rate,-1.3306,-6.9803,3.6672,False
-stride,none,value,price,1.0113,-2.3754,5.3470,False
-stride,none,value,return,0.9233,-2.4466,5.0978,False
-stride,none,value,volume,-0.5867,-6.4068,5.3024,False
-stride,4 missing,gdp,cpi,-0.2194,-1.4224,1.0434,False
-stride,4 missing,gdp,policy_rate,0.0758,-0.9840,1.2886,False
-stride,4 missing,gdp,price,-0.0541,-0.7294,0.7670,False
-stride,4 missing,gdp,return,-0.0637,-0.7155,0.4626,False
-stride,4 missing,gdp,volume,0.0240,-1.0681,1.2372,False
-stride,4 missing,gdp,value,-0.0471,-1.4997,1.2054,False
-stride,4 missing,cpi,gdp,-0.0712,-2.0588,1.9088,False
-stride,4 missing,cpi,policy_rate,-0.3095,-2.7520,2.3302,False
-stride,4 missing,cpi,price,0.0667,-2.1839,2.4046,False
-stride,4 missing,cpi,return,0.1291,-0.9857,1.5053,False
-stride,4 missing,cpi,volume,-0.1842,-3.5238,2.8857,False
-stride,4 missing,cpi,value,-0.0104,-3.8658,3.6758,False
-stride,4 missing,policy_rate,gdp,0.4640,-1.7361,2.8976,False
-stride,4 missing,policy_rate,cpi,0.2681,-3.8526,3.3921,False
-stride,4 missing,policy_rate,price,-1.0822,-4.4920,1.7015,False
-stride,4 missing,policy_rate,return,-0.0322,-1.7505,1.8595,False
-stride,4 missing,policy_rate,volume,-0.2203,-4.1830,2.9927,False
-stride,4 missing,policy_rate,value,-0.6961,-5.6469,3.0832,False
-stride,4 missing,price,gdp,1.4400,-2.0600,5.4280,False
-stride,4 missing,price,cpi,0.2947,-5.1242,5.2779,False
-stride,4 missing,price,policy_rate,3.0805,-1.6137,8.9985,False
-stride,4 missing,price,return,-1.7552,-4.5303,1.1012,False
-stride,4 missing,price,volume,-0.3405,-5.4380,5.7971,False
-stride,4 missing,price,value,-0.6825,-6.9406,6.5569,False
-stride,4 missing,return,gdp,-0.1601,-1.5621,1.9358,False
-stride,4 missing,return,cpi,-0.0861,-2.2069,2.1207,False
-stride,4 missing,return,policy_rate,-0.1919,-2.0354,2.4499,False
-stride,4 missing,return,price,-0.3792,-2.2227,1.3034,False
-stride,4 missing,return,volume,-0.1702,-1.9899,1.5857,False
-stride,4 missing,return,value,-0.3673,-2.6740,1.6767,False
-stride,4 missing,volume,gdp,-0.3624,-3.5051,2.5040,False
-stride,4 missing,volume,cpi,-0.4142,-6.0957,3.7060,False
-stride,4 missing,volume,policy_rate,-0.7335,-4.0781,2.9747,False
-stride,4 missing,volume,price,1.1965,-1.3795,4.5984,False
-stride,4 missing,volume,return,0.0870,-1.5368,1.7925,False
-stride,4 missing,volume,value,1.7247,-3.0489,6.3959,False
-stride,4 missing,value,gdp,-0.0159,-3.6597,3.6703,False
-stride,4 missing,value,cpi,1.2559,-3.5113,8.6710,False
-stride,4 missing,value,policy_rate,-0.7761,-6.5353,4.4815,False
-stride,4 missing,value,price,0.7262,-3.6401,4.6201,False
-stride,4 missing,value,return,0.0666,-2.6483,3.1354,False
-stride,4 missing,value,volume,-0.0415,-6.2628,5.9253,False
-stride,11 missing,gdp,cpi,-0.3471,-3.6894,3.1042,False
-stride,11 missing,gdp,policy_rate,0.2039,-2.3887,2.3555,False
-stride,11 missing,gdp,price,0.2723,-1.5148,2.0918,False
-stride,11 missing,gdp,return,-0.0914,-1.6177,1.6203,False
-stride,11 missing,gdp,volume,0.3189,-2.3095,3.0408,False
-stride,11 missing,gdp,value,0.2707,-2.1179,3.3326,False
-stride,11 missing,cpi,gdp,0.1570,-2.5360,3.1056,False
-stride,11 missing,cpi,policy_rate,-0.0366,-2.9008,2.9039,False
-stride,11 missing,cpi,price,0.4608,-2.3626,3.3470,False
-stride,11 missing,cpi,return,0.0496,-1.8564,2.2768,False
-stride,11 missing,cpi,volume,-0.1785,-4.0935,3.2413,False
-stride,11 missing,cpi,value,0.1953,-3.5893,3.9983,False
-stride,11 missing,policy_rate,gdp,0.3183,-4.2315,6.9299,False
-stride,11 missing,policy_rate,cpi,0.0710,-8.1182,7.2354,False
-stride,11 missing,policy_rate,price,-1.2183,-6.9432,3.9319,False
-stride,11 missing,policy_rate,return,-0.0727,-4.2332,3.9393,False
-stride,11 missing,policy_rate,volume,-0.2164,-6.1289,5.5223,False
-stride,11 missing,policy_rate,value,-0.5738,-8.8847,6.3244,False
-stride,11 missing,price,gdp,1.2054,-3.1615,5.4618,False
-stride,11 missing,price,cpi,0.3191,-6.7821,5.7560,False
-stride,11 missing,price,policy_rate,3.6026,-0.6028,7.0948,False
-stride,11 missing,price,return,-1.8668,-4.8174,2.0733,False
-stride,11 missing,price,volume,-1.4596,-5.6086,2.1981,False
-stride,11 missing,price,value,-1.9617,-6.8616,2.8369,False
-stride,11 missing,return,gdp,-0.5963,-3.4342,2.3434,False
-stride,11 missing,return,cpi,0.1037,-3.3041,4.0989,False
-stride,11 missing,return,policy_rate,-0.3129,-3.0758,3.7272,False
-stride,11 missing,return,price,-0.5430,-3.1053,1.7762,False
-stride,11 missing,return,volume,-0.2497,-3.6797,2.4073,False
-stride,11 missing,return,value,-0.3721,-4.2612,3.4095,False
-stride,11 missing,volume,gdp,-0.4601,-4.0910,3.1224,False
-stride,11 missing,volume,cpi,-0.5224,-6.8667,4.5941,False
-stride,11 missing,volume,policy_rate,-0.7537,-4.7113,3.4462,False
-stride,11 missing,volume,price,1.2717,-2.4195,4.5937,False
-stride,11 missing,volume,return,0.0267,-2.7647,3.0965,False
-stride,11 missing,volume,value,1.5144,-3.9053,6.4675,False
-stride,11 missing,value,gdp,0.3638,-3.9658,5.1829,False
-stride,11 missing,value,cpi,1.2083,-4.7860,11.1779,False
-stride,11 missing,value,policy_rate,-0.4265,-5.0572,5.4817,False
-stride,11 missing,value,price,1.5216,-2.9591,5.6074,False
-stride,11 missing,value,return,-0.4009,-3.7573,3.8662,False
-stride,11 missing,value,volume,0.6768,-5.4296,5.9986,False
+plugin,none,gdp,cpi,0.6491,-0.1770,2.5407,False
+plugin,none,gdp,policy_rate,0.8117,-0.1614,2.9531,False
+plugin,none,gdp,price,-0.2797,-1.0762,0.1387,False
+plugin,none,gdp,return,-0.0005,-0.7023,0.4710,False
+plugin,none,gdp,volume,-0.1981,-1.0777,0.4179,False
+plugin,none,gdp,value,-0.2573,-1.3154,0.3147,False
+plugin,none,cpi,gdp,-0.0002,-0.6822,0.5804,False
+plugin,none,cpi,policy_rate,0.0855,-2.5900,2.7258,False
+plugin,none,cpi,price,-0.0252,-0.9935,0.7892,False
+plugin,none,cpi,return,-0.0058,-0.6117,0.7381,False
+plugin,none,cpi,volume,-0.4861,-1.9554,1.3535,False
+plugin,none,cpi,value,-0.0800,-1.9998,1.7444,False
+plugin,none,policy_rate,gdp,0.0176,-0.8788,0.9463,False
+plugin,none,policy_rate,cpi,1.4234,-0.0422,3.2398,False
+plugin,none,policy_rate,price,-0.6797,-1.8778,0.2746,False
+plugin,none,policy_rate,return,0.0643,-1.1117,0.8727,False
+plugin,none,policy_rate,volume,-0.5092,-1.7686,0.7211,False
+plugin,none,policy_rate,value,-0.6351,-2.0548,0.6799,False
+plugin,none,price,gdp,-0.2800,-1.2975,1.3402,False
+plugin,none,price,cpi,-1.7768,-6.6822,3.0375,False
+plugin,none,price,policy_rate,-2.2489,-8.3141,3.9623,False
+plugin,none,price,return,0.1432,-1.2688,2.1921,False
+plugin,none,price,volume,0.4001,-1.4999,2.9094,False
+plugin,none,price,value,0.5560,-1.5586,3.0402,False
+plugin,none,return,gdp,-0.0690,-0.4482,0.5861,False
+plugin,none,return,cpi,-1.0937,-2.3531,0.1351,False
+plugin,none,return,policy_rate,-1.3771,-3.0554,0.2109,False
+plugin,none,return,price,0.4521,-0.1336,1.0807,False
+plugin,none,return,volume,0.3109,-0.3460,1.0748,False
+plugin,none,return,value,0.4094,-0.3809,1.1791,False
+plugin,none,volume,gdp,0.1099,-1.3320,1.2552,False
+plugin,none,volume,cpi,1.2452,-3.5261,5.8056,False
+plugin,none,volume,policy_rate,1.3423,-3.8214,6.9584,False
+plugin,none,volume,price,-0.4163,-2.4493,1.5576,False
+plugin,none,volume,return,-0.0511,-1.7672,1.2678,False
+plugin,none,volume,value,-0.3657,-3.3164,2.0291,False
+plugin,none,value,gdp,-0.1309,-2.0793,2.0130,False
+plugin,none,value,cpi,-0.3556,-10.0442,8.7190,False
+plugin,none,value,policy_rate,-1.2514,-12.0848,9.2659,False
+plugin,none,value,price,0.3746,-2.5541,4.0921,False
+plugin,none,value,return,0.0644,-2.2855,3.0314,False
+plugin,none,value,volume,0.0440,-4.5407,4.2234,False
+stride,none,gdp,cpi,0.6491,-1.4490,3.8234,False
+stride,none,gdp,policy_rate,0.8117,-1.6655,4.4036,False
+stride,none,gdp,price,-0.2797,-1.6922,0.7113,False
+stride,none,gdp,return,-0.0005,-1.3146,1.0730,False
+stride,none,gdp,volume,-0.1981,-1.8381,1.1916,False
+stride,none,gdp,value,-0.2573,-2.0360,1.0649,False
+stride,none,cpi,gdp,-0.0002,-1.2570,1.0878,False
+stride,none,cpi,policy_rate,0.0855,-5.1739,5.0518,False
+stride,none,cpi,price,-0.0252,-1.7381,1.5613,False
+stride,none,cpi,return,-0.0058,-1.1705,1.3287,False
+stride,none,cpi,volume,-0.4861,-3.5546,2.8958,False
+stride,none,cpi,value,-0.0800,-3.7671,3.5116,False
+stride,none,policy_rate,gdp,0.0176,-1.7297,1.7749,False
+stride,none,policy_rate,cpi,1.4234,-1.6399,4.8044,False
+stride,none,policy_rate,price,-0.6797,-2.8662,1.2443,False
+stride,none,policy_rate,return,0.0643,-1.9671,1.7575,False
+stride,none,policy_rate,volume,-0.5092,-2.9323,1.7964,False
+stride,none,policy_rate,value,-0.6351,-3.3715,2.0514,False
+stride,none,price,gdp,-0.2800,-2.6480,2.7187,False
+stride,none,price,cpi,-1.7768,-11.2699,7.6252,False
+stride,none,price,policy_rate,-2.2489,-14.1964,9.9000,False
+stride,none,price,return,0.1432,-2.9442,3.8240,False
+stride,none,price,volume,0.4001,-3.5811,4.9907,False
+stride,none,price,value,0.5560,-3.8526,5.2643,False
+stride,none,return,gdp,-0.0690,-0.9214,1.0639,False
+stride,none,return,cpi,-1.0937,-3.5720,1.4483,False
+stride,none,return,policy_rate,-1.3771,-4.5992,1.7080,False
+stride,none,return,price,0.4521,-0.7120,1.6695,False
+stride,none,return,volume,0.3109,-1.0670,1.7919,False
+stride,none,return,value,0.4094,-1.1870,1.9128,False
+stride,none,volume,gdp,0.1099,-2.5320,2.4106,False
+stride,none,volume,cpi,1.2452,-8.3675,10.1022,False
+stride,none,volume,policy_rate,1.3423,-9.8360,12.4348,False
+stride,none,volume,price,-0.4163,-4.4673,3.8136,False
+stride,none,volume,return,-0.0511,-3.2132,2.7345,False
+stride,none,volume,value,-0.3657,-5.8084,4.5422,False
+stride,none,value,gdp,-0.1309,-4.2930,3.9446,False
+stride,none,value,cpi,-0.3556,-18.9004,17.3730,False
+stride,none,value,policy_rate,-1.2514,-21.7112,19.3435,False
+stride,none,value,price,0.3746,-5.9061,7.5282,False
+stride,none,value,return,0.0644,-4.6239,5.5996,False
+stride,none,value,volume,0.0440,-8.7875,8.7516,False
+stride,4 missing,gdp,cpi,0.4520,-1.3778,3.0758,False
+stride,4 missing,gdp,policy_rate,0.8050,-1.2491,3.5017,False
+stride,4 missing,gdp,price,-0.3351,-1.9401,0.8888,False
+stride,4 missing,gdp,return,-0.0067,-0.9705,0.8122,False
+stride,4 missing,gdp,volume,-0.2797,-2.5392,1.4504,False
+stride,4 missing,gdp,value,-0.4209,-2.4007,1.3355,False
+stride,4 missing,cpi,gdp,0.2001,-1.5509,2.3650,False
+stride,4 missing,cpi,policy_rate,0.3286,-3.8667,4.7224,False
+stride,4 missing,cpi,price,-0.1147,-3.0674,2.9729,False
+stride,4 missing,cpi,return,-0.1249,-1.7517,1.4167,False
+stride,4 missing,cpi,volume,-0.3071,-4.1299,3.4464,False
+stride,4 missing,cpi,value,-0.1310,-4.0694,4.3218,False
+stride,4 missing,policy_rate,gdp,-0.4821,-2.7013,1.9115,False
+stride,4 missing,policy_rate,cpi,1.2955,-1.8744,5.7843,False
+stride,4 missing,policy_rate,price,-0.6162,-3.9918,2.3235,False
+stride,4 missing,policy_rate,return,-0.0569,-2.1209,1.8373,False
+stride,4 missing,policy_rate,volume,-0.4562,-4.1624,2.7796,False
+stride,4 missing,policy_rate,value,-0.5534,-4.2207,2.7370,False
+stride,4 missing,price,gdp,0.8698,-3.0910,4.3192,False
+stride,4 missing,price,cpi,0.5499,-6.4856,5.9348,False
+stride,4 missing,price,policy_rate,0.1088,-7.8913,7.5837,False
+stride,4 missing,price,return,-1.1283,-4.8592,2.7158,False
+stride,4 missing,price,volume,0.6819,-6.0419,7.9613,False
+stride,4 missing,price,value,0.4047,-8.0542,8.0852,False
+stride,4 missing,return,gdp,-0.0841,-1.7234,2.1069,False
+stride,4 missing,return,cpi,-0.6817,-3.3214,2.0295,False
+stride,4 missing,return,policy_rate,-0.9890,-4.6022,1.7954,False
+stride,4 missing,return,price,0.4172,-1.7755,3.6121,False
+stride,4 missing,return,volume,0.3538,-2.2803,4.2433,False
+stride,4 missing,return,value,0.2792,-2.6465,4.0738,False
+stride,4 missing,volume,gdp,-0.0527,-2.6686,2.5883,False
+stride,4 missing,volume,cpi,0.7462,-4.2456,7.6650,False
+stride,4 missing,volume,policy_rate,0.4527,-4.5310,5.6797,False
+stride,4 missing,volume,price,0.7502,-3.0589,4.8141,False
+stride,4 missing,volume,return,-0.1581,-2.2001,2.7606,False
+stride,4 missing,volume,value,0.6287,-4.5680,6.1075,False
+stride,4 missing,value,gdp,0.4877,-3.8944,5.0101,False
+stride,4 missing,value,cpi,-0.7277,-10.7365,6.4731,False
+stride,4 missing,value,policy_rate,-1.3295,-9.9129,7.3509,False
+stride,4 missing,value,price,0.6500,-5.3368,5.8723,False
+stride,4 missing,value,return,-0.2012,-3.8603,3.8849,False
+stride,4 missing,value,volume,-0.5143,-9.5768,6.7408,False
+stride,11 missing,gdp,cpi,0.9472,-3.0576,5.1758,False
+stride,11 missing,gdp,policy_rate,1.2672,-1.6467,4.6536,False
+stride,11 missing,gdp,price,-0.1950,-1.9912,1.3984,False
+stride,11 missing,gdp,return,-0.1355,-1.5986,1.4768,False
+stride,11 missing,gdp,volume,-0.0766,-2.2849,2.7472,False
+stride,11 missing,gdp,value,-0.1407,-3.1461,3.4743,False
+stride,11 missing,cpi,gdp,0.3702,-5.4335,5.2529,False
+stride,11 missing,cpi,policy_rate,1.2703,-5.8941,9.8715,False
+stride,11 missing,cpi,price,-0.2239,-5.8386,3.6342,False
+stride,11 missing,cpi,return,-0.5636,-3.9688,3.8695,False
+stride,11 missing,cpi,volume,0.1088,-9.2501,6.4834,False
+stride,11 missing,cpi,value,-0.2686,-9.8489,5.8817,False
+stride,11 missing,policy_rate,gdp,0.3817,-6.3511,6.8944,False
+stride,11 missing,policy_rate,cpi,2.4759,-5.5896,16.2063,False
+stride,11 missing,policy_rate,price,-0.4069,-4.2585,3.7093,False
+stride,11 missing,policy_rate,return,-0.3074,-5.9329,2.9818,False
+stride,11 missing,policy_rate,volume,-0.1932,-5.4189,7.2517,False
+stride,11 missing,policy_rate,value,-0.6922,-9.7468,6.0673,False
+stride,11 missing,price,gdp,0.9728,-8.3255,8.3832,False
+stride,11 missing,price,cpi,0.8538,-15.8336,13.4099,False
+stride,11 missing,price,policy_rate,1.6279,-10.1249,12.7261,False
+stride,11 missing,price,return,-1.5167,-8.5329,4.9202,False
+stride,11 missing,price,volume,-0.6319,-11.5863,8.2186,False
+stride,11 missing,price,value,-1.2187,-18.1118,8.5806,False
+stride,11 missing,return,gdp,-0.1100,-4.9866,4.7953,False
+stride,11 missing,return,cpi,-1.2900,-8.4416,6.0875,False
+stride,11 missing,return,policy_rate,-1.5332,-8.9160,4.6343,False
+stride,11 missing,return,price,0.3460,-3.5746,4.7260,False
+stride,11 missing,return,volume,0.3861,-4.0877,5.6457,False
+stride,11 missing,return,value,0.4749,-4.8102,5.0349,False
+stride,11 missing,volume,gdp,0.2536,-5.5868,6.4619,False
+stride,11 missing,volume,cpi,1.2968,-7.4158,13.1652,False
+stride,11 missing,volume,policy_rate,0.0534,-8.4704,9.9399,False
+stride,11 missing,volume,price,0.5806,-3.9766,6.4573,False
+stride,11 missing,volume,return,-0.5005,-4.6194,5.0184,False
+stride,11 missing,volume,value,-0.1922,-11.3711,8.8342,False
+stride,11 missing,value,gdp,0.5196,-7.9577,11.7510,False
+stride,11 missing,value,cpi,0.8129,-13.2278,19.1466,False
+stride,11 missing,value,policy_rate,0.5013,-15.3829,11.9305,False
+stride,11 missing,value,price,0.8971,-6.6956,7.4898,False
+stride,11 missing,value,return,-0.2557,-8.0843,5.8052,False
+stride,11 missing,value,volume,0.2837,-11.8592,8.5612,False

@@ -40,6 +40,12 @@ def _experiments() -> dict[str, Experiment]:
     for name, s in (("t4", Setting(1, SIZES[1], shocks="t4")), ("laplace", Setting(1, SIZES[1], shocks="laplace")),
                     ("error10", Setting(1, SIZES[1], error_ratio=0.1)), ("error30", Setting(1, SIZES[1], error_ratio=0.3))):
         out[f"departure_{name}_test"] = Experiment("main", "test", main, s)
+    fresh = {"calibration": 20761231, "test": 40761231}
+    for part in ("calibration", "test"):
+        for p, sizes, s in ((1, SIZES[1], {"bands": ("stride", "plugin"), "methods": ("stride", "plugin", "no_reselection")}),
+                            (2, (40, 80, 150), {"kinds": ("missing",), "methods": ("stride", "no_reselection")}),
+                            (3, (80, 150), {"kinds": ("missing",), "methods": ("stride", "no_reselection")})):
+            out[f"replication_p{p}_{part}"] = Experiment("replication", part, fresh[part], Setting(p, sizes, **s))
     out["flag_test"] = Experiment("flag", "test", 20761115, Setting(1, SIZES[1], features=True))
     return out
 

@@ -2,13 +2,15 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from functools import partial
 
 import numpy as np
 
 from .baselines import bvar_minnesota, full_var, psel, psel_union, tlp
+from .calibration import BETA
 from .flag import FEATURES, pair_features
 from .generator import System, draw_system
-from .method import stride, stride_no_counts
+from .method import TAU, joint_band, plugin, rows_per_regressor, stride, stride_no_counts
 from .skeleton import KINDS, damage_skeleton, stated_kind
 from .topology import Topology
 
@@ -21,6 +23,8 @@ RATES = (0.2, 0.5)
 METHODS = {
     "stride": (stride, 24099),
     "no_counts": (stride_no_counts, 255277),
+    "plugin": (plugin, 551201),
+    "no_reselection": (partial(stride, reselect=False), 77003),     # only where the selection would be repeated
     "bvar": (bvar_minnesota, 0),          # seeded by its input
     "psel_union": (psel_union, 0),        # seeded by its input
     "psel": (psel, 985186),
@@ -38,6 +42,8 @@ class Setting:
     shocks: str = "gaussian"
     error_ratio: float = 0.0
     features: bool = False
+    kinds: tuple[str, ...] = KINDS
+    bands: tuple[str, ...] = ()        # methods whose draws also give the two joint bands
 
 
 def damaged_skeletons(system: System, seed: int, kinds=KINDS) -> dict:
@@ -67,17 +73,26 @@ def run_unit(topology: Topology, seed: int, setting: Setting) -> list[dict]:
     for T in s.T:
         data = system.simulate(T, np.random.default_rng([seed, 2, T]), s.shocks, s.error_ratio)
         for cell, skel in enumerate(damaged_skeletons(system, seed).values()):
+            if stated_kind(skel.damage) not in s.kinds:
+                continue
             for name in s.methods:
+                selective = stated_kind(skel.damage) == "missing" and rows_per_regressor(skel, T, s.p) < TAU
+                if name == "no_reselection" and not selective:
+                    continue
                 fn, tag = METHODS[name]
                 res = fn(data, skel.copy(), s.p, H, N_BOOT, np.random.default_rng([seed, 3, T, cell, tag]))
-                record = {"T": T, "kind": stated_kind(skel.damage), "method": name, "ok": res.ok,
-                          "dist": np.empty(0), "half": np.empty(0)}
-                if s.features:
-                    record["X"] = np.empty((0, len(FEATURES)))
-                if res.ok:
-                    mid = (res.lo + res.hi) / 2
-                    record.update(dist=np.abs(C - mid)[pairs], half=((res.hi - res.lo) / 2)[pairs])
+                results = {name: res}
+                if name in s.bands:
+                    results.update({f"{name}_sup_t": joint_band(res), f"{name}_k_fwe": joint_band(res, BETA)})
+                for label, r in results.items():
+                    record = {"T": T, "kind": stated_kind(skel.damage), "method": label, "ok": r.ok,
+                              "dist": np.empty(0), "half": np.empty(0)}
                     if s.features:
-                        record["X"] = pair_features(res, skel, T, s.p, pairs)
-                records.append(record)
+                        record["X"] = np.empty((0, len(FEATURES)))
+                    if r.ok:
+                        mid = (r.lo + r.hi) / 2
+                        record.update(dist=np.abs(C - mid)[pairs], half=((r.hi - r.lo) / 2)[pairs])
+                        if s.features:
+                            record["X"] = pair_features(r, skel, T, s.p, pairs)
+                    records.append(record)
     return records

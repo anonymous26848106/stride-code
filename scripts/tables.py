@@ -103,6 +103,8 @@ def main():
     for name in ("compare", "compare_feedback"):
         runs[f"{name}_calibration"], runs[f"{name}_test"] = load(f"{name}_calibration"), load(f"{name}_test")
         write_csv(a.results / f"{name}.csv", comparison(runs[f"{name}_test"], read_factors(a.results, name)))
+    for p in (1, 2, 3):
+        runs[f"replication_p{p}_calibration"], runs[f"replication_p{p}_test"] = (load(f"replication_p{p}_{part}") for part in ("calibration", "test"))
     topology_scores(a.results / "topology_scores.csv.gz", runs)
 
 

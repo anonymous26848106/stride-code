@@ -31,11 +31,26 @@ class IntervalResult:
     C: np.ndarray | None = None    # point estimate, C[j, i] for the effect of i on j
     lo: np.ndarray | None = None
     hi: np.ndarray | None = None
+    draws: np.ndarray | None = None  # effects on the bootstrap series, (draw, j, i)
     info: dict = field(default_factory=dict)
 
     @property
     def ok(self) -> bool:
         return self.status == "ok"
+
+
+def joint_band(res: IntervalResult, share: float = 0.0, level: float = 0.90) -> IntervalResult:
+    """Band C +- q * sd whose q bounds, on the bootstrap draws and with probability ``level``, the share of missed pairs.
+
+    ``share=0`` is the sup-t band; ``share=0.1`` lets a tenth of the pairs lie outside (generalized familywise error).
+    """
+    if not res.ok:
+        return res
+    mean, sd = res.draws.mean(axis=0), res.draws.std(axis=0, ddof=1)
+    use = ~np.eye(len(sd), dtype=bool) & (sd > 0)
+    t = np.sort(np.abs(res.draws[:, use] - mean[use]) / sd[use], axis=1)[:, ::-1]
+    q = float(np.quantile(t[:, math.floor(share * t.shape[1] + 1e-12)], level))
+    return IntervalResult("ok", res.C, res.C - q * sd, res.C + q * sd, res.draws, {**res.info, "q": q})
 
 
 def rescale(res: IntervalResult, c: float | None) -> IntervalResult:
@@ -45,7 +60,7 @@ def rescale(res: IntervalResult, c: float | None) -> IntervalResult:
     if c is None or not math.isfinite(c):
         return IntervalResult("abstain")
     mid, half = (res.lo + res.hi) / 2, (res.hi - res.lo) / 2
-    return IntervalResult("ok", res.C, mid - c * half, mid + c * half, {**res.info, "c": c})
+    return IntervalResult("ok", res.C, mid - c * half, mid + c * half, res.draws, {**res.info, "c": c})
 
 
 def plugin(data, skel: Skeleton, p: int, H: int, n_boot: int, rng) -> IntervalResult:
@@ -56,7 +71,7 @@ def plugin(data, skel: Skeleton, p: int, H: int, n_boot: int, rng) -> IntervalRe
     draws = bootstrap_effects(data, fit, H, n_boot, rng)
     if too_few(draws, n_boot):
         return IntervalResult("bootstrap_failed")
-    return IntervalResult("ok", cumulative(irf(fit.B, H), H), *percentile_interval(draws))
+    return IntervalResult("ok", cumulative(irf(fit.B, H), H), *percentile_interval(draws), draws)
 
 
 # ---------------------------------------------------------------------------------------- step 1: screening
@@ -253,7 +268,7 @@ def _interval(data, base: Skeleton, p, H, n_boot, rng, *, terms, select, reselec
     if too_few(draws, n_boot):
         return IntervalResult("bootstrap_failed")
     C = draws.mean(axis=0) if average(restored, pool, opened) else cumulative(irf(fit.B, H), H)
-    return IntervalResult("ok", C, *percentile_interval(draws),
+    return IntervalResult("ok", C, *percentile_interval(draws), draws,
                           {"n_restored": len(restored), "n_opened": None if opened is None else len(opened),
                            "selective": opened is not None})
 
